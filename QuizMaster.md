@@ -9,3 +9,5 @@ Each time a color object reaches a score of 3 the QuizMaster.
 The game is over when all color objects reach 3 points and will change the text on the billboard and play a sound to notify the player they've completed the game.
 
 The methods for submitting an answer and setting the active language are public
+
+The QuizMaster is a singleton so it can be called at runtime by using "QuizMaster.Instance"
